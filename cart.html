@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - Bean Boutique</title>
+    <link rel="stylesheet" href="coffeesel.css">
+    <style>
+        body {
+            background-color: #1a1a1a;
+            color: #fff;
+            font-family: 'Roboto', sans-serif;
+        }
+        header {
+            background-color: #000;
+            padding: 20px;
+            border-bottom: 2px solid #d4af37;
+        }
+        .cart-container {
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .cart-item {
+            border-bottom: 1px solid #d4af37;
+            padding: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            background-color: #333;
+            border-radius: 5px;
+            transition: transform 0.2s;
+        }
+        .cart-item:hover {
+            transform: scale(1.02);
+        }
+        .cart-item img {
+            width: 70px;
+            margin-right: 10px;
+        }
+        .cart-item strong {
+            color: #d4af37;
+        }
+        .remove-button {
+            background-color: #d4af37;
+            color: #000;
+            border: none;
+            padding: 5px 10px;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background-color 0.2s;
+        }
+        .remove-button:hover {
+            background-color: #b89f30;
+        }
+        #cartTotal {
+            color: #d4af37;
+            font-size: 18px;
+            margin-top: 20px;
+        }
+        .checkout-button {
+            background-color: #d4af37;
+            color: #000;
+            border: none;
+            padding: 10px 15px;
+            cursor: pointer;
+            border-radius: 5px;
+            font-size: 18px;
+            margin-top: 20px;
+            transition: background-color 0.2s;
+        }
+        .checkout-button:hover {
+            background-color: #b89f30;
+        }
+        /* Modal styles */
+        .modal {
+            display: none; /* Hidden by default */
+            position: fixed;
+            z-index: 1;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgba(0, 0, 0, 0.8);
+            padding-top: 60px;
+        }
+        .modal-content {
+            background-color: #333;
+            margin: 5% auto;
+            padding: 20px;
+            border: 1px solid #d4af37;
+            width: 80%; /* Could be more or less, depending on screen size */
+            color: #fff;
+        }
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .close {
+            color: #d4af37;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        .payment-option {
+            margin: 10px 0;
+            padding: 10px;
+            background-color: #444;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+        .payment-option:hover {
+            background-color: #555;
+        }
+        /* Success message styles */
+        #successMessage {
+            display: none;
+            color: #d4af37;
+            font-size: 24px;
+            margin-top: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+<!-- Header Section -->
+<header>
+    <nav>
+        <div class="logo">Bean Boutique</div>
+        <ul>
+            <li><a href="index.html" class="hover-link">Home</a></li>
+            <li><a href="coffeesel.html" class="hover-link">Coffee Selection</a></li>
+            <li><a href="brewingeq.html" class="hover-link">Brewing Equipment</a></li>
+            <li><a href="events.html" class="hover-link">Events</a></li>
+            <li><a href="offers.html" class="hover-link">Special Offers</a></li>
+            <li><a href="cart.html" class="hover-link">Cart</a></li>
+        </ul>
+        <div class="search-bar">
+            <input type="text" placeholder="Search..." class="search-input">
+            <button class="search-button">&#128270;</button>
+        </div>
+    </nav>
+</header>
+
+    <div class="cart-container">
+        <h2 style="color: #d4af37;">Your Cart</h2>
+        <div id="cartItems"></div>
+        <div id="cartTotal" style="color: #d4af37; font-size: 18px; margin-top: 20px;"></div>
+        <button class="checkout-button" onclick="openModal()">Proceed to Checkout</button>
+        <div id="successMessage"></div> <!-- Success message container -->
+    </div>
+
+    <!-- Modal for Payment Options -->
+    <div id="paymentModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Payment Options</h2>
+                <span class="close" onclick="closeModal()">&times;</span>
+            </div>
+            <div class="payment-option" onclick="completePayment('UPI')">UPI</div>
+            <div class="payment-option" onclick="completePayment('Credit Card')">Credit Card</div>
+            <!-- Manual CAPTCHA -->
+    <div id="captchaContainer">
+    <label for="captchaAnswer">What is 3 + 5?</label>
+    <input type="text" id="captchaAnswer" placeholder="Your Answer" />
+</div>
+
+<div id="successMessage" class="hidden-message"></div>
+
+        </div>
+    </div>
+<!-- Footer Section -->
+<footer>
+    <div class="footer-container">
+        <!-- About Section -->
+        <div class="footer-section about">
+            <h3>About Bean Boutique</h3>
+            <p>At Bean Boutique, we are passionate about serving the finest quality coffee. From our carefully curated beans to our artisanal brewing methods, every cup is crafted with love and dedication. Visit us for a coffee experience like no other.</p>
+        </div>
+
+        <!-- Useful Links -->
+        <div class="footer-section links">
+            <h4>Useful Links</h4>
+            <ul>
+                <li><a href="#" class="hover-link">Home</a></li>
+                <li><a href="#" class="hover-link">About Us</a></li>
+                <li><a href="#" class="hover-link">Services</a></li>
+                <li><a href="#" class="hover-link">Privacy Policy</a></li>
+                <li><a href="#" class="hover-link">Terms & Conditions</a></li>
+            </ul>
+        </div>
+
+        <!-- Newsletter Subscription -->
+        <div class="footer-section newsletter">
+            <h4>Join Our Newsletter</h4>
+            <p>Stay updated with our latest offers, news, and coffee tips. Subscribe to our newsletter for exclusive content.</p>
+            <form>
+                <input type="email" placeholder="Enter your email">
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+
+        <!-- Social Media Links -->
+        <div class="footer-section social-media">
+            <h4>Follow Us</h4>
+            <a href="#" class="hover-link">
+                <img src="images/fb.png" alt="Facebook"> Facebook
+            </a>
+            <a href="#" class="hover-link">
+                <img src="images/insta.png" alt="Instagram"> Instagram
+            </a>
+            <a href="#" class="hover-link">
+                <img src="images/x.jpg" alt="Twitter"> Twitter
+            </a>
+        </div>
+    </div>
+
+    <!-- Google Map -->
+    <div class="map-container">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d1205.1227138114348!2d72.83336684139765!3d18.932205179173963!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sin!4v1728985368038!5m2!1sen!2sin" 
+            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+
+    <hr>
+    
+    <div class="footer-bottom">
+        <p>© 2024 Bean Boutique | All rights reserved.</p>
+    </div>
+</footer>
+    <script src="cart.js"></script>
+    
+</body>
+</html>

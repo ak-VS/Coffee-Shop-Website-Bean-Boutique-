@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bean Boutique</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="coffeesel.css">
+</head>
+<body>
+<!-- Header Section -->
+<header>
+    <nav>
+        <div class="logo">Bean Boutique</div>
+        <ul>
+            <li><a href="index.html" class="hover-link">Home</a></li>
+            <li><a href="coffeesel.html" class="hover-link">Coffee Selection</a></li>
+            <li><a href="brewingeq.html" class="hover-link">Brewing Equipment</a></li>
+            <li><a href="events.html" class="hover-link">Events</a></li>
+            <li><a href="offers.html" class="hover-link">Special Offers</a></li>
+            <li><a href="cart.html" class="hover-link">Cart</a></li>
+        </ul>
+        <div class="search-bar">
+            <input type="text" placeholder="Search..." class="search-input">
+            <button class="search-button">&#128270;</button>
+        </div>
+    </nav>
+</header>
+<div class="coffee-search-container">
+    <input type="text" id="coffeeSearchInput" class="coffee-search-input" placeholder="Search coffee...">
+    <button class="coffee-search-button">
+        
+    </button>
+</div>
+
+
+    <!-- Coffee Catalogue Section -->
+    <div class="catalogue">
+        <!-- Coffee Item 1 -->
+        <div class="coffee-item">
+            <img src="images/c1.jpg" alt="French Roast" width="160px">
+            <h3>French Roast</h3>
+            <h5>Description: A dark, intense roast with smoky flavor.
+                <br>
+                Tasting Notes: Bold, smoky, dark chocolate.
+                <br>
+                Brewing: Perfect for French press, espresso.</h5>
+            <p>₹550</p>
+            <div class="order-controls">
+                <input type="number" class="quantity" value="1" min="1" id="quantity-french-roast">
+                <button onclick="addToCart('French Roast', 'Delicious dark roast coffee.', 'images/c1.jpg', 550, 'quantity-french-roast')">Add to Cart</button>
+            </div>
+        </div>
+        
+        <!-- Coffee Item 2 -->
+        <div class="coffee-item">
+            <img src="images/c10.jpg" alt="Espresso Blend"  width="160px">
+            <h3>Espresso Blend</h3>
+            <h5>Description: A rich, balanced blend.
+                <br>
+                Tasting Notes: Dark chocolate, mild fruitiness, smooth finish.
+                <br>
+                Brewing: Best for espresso also suitable: AeroPress</h5>
+            <p>₹600</p>
+            <div class="order-controls">
+                <input type="number" class="quantity" value="1" min="1" id="quantity-espresso-blend">
+                <button onclick="addToCart('Espresso Blend', 'Rich and bold flavor.', 'images/c10.jpg', 600, 'quantity-espresso-blend')">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Coffee Item 3 -->
+        <div class="coffee-item">
+            <img src="images/c6.jpg" alt="Colombian Supremo"  width="160px">
+            <h3>Colombian Supremo</h3>
+            <h5>Description: A medium roast: smooth & balanced.
+                <br>
+                Tasting Notes: Notes of caramel, citrus, a clean finish.
+                <br>
+                Brewing: Ideal for drip and French press.</h5>
+            <p>₹700</p>
+            <div class="order-controls">
+                <input type="number" class="quantity" value="1" min="1" id="quantity-colombian-supremo">
+                <button onclick="addToCart('Colombian Supremo', 'Balanced and smooth.', 'images/c6.jpg', 700, 'quantity-colombian-supremo')">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Coffee Item 4 -->
+        <div class="coffee-item">
+            <img src="images/c5.jpg" alt="Italian Roast"  width="160px">
+            <h3>Italian Roast</h3>
+            <h5>Description: A very dark roast with bold, smoky flavor.
+                <br>
+                Tasting Notes: Deeply roasted, with notes of toasted caramel.
+                <br>
+                Brewing: Excellent for espresso, moka pot.</h5>
+            <p>₹650</p>
+            <div class="order-controls">
+                <input type="number" class="quantity" value="1" min="1" id="quantity-italian-roast">
+                <button onclick="addToCart('Italian Roast', 'Smoky and intense.', 'images/c5.jpg', 650, 'quantity-italian-roast')">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Coffee Item 5 -->
+        <div class="coffee-item">
+            <img src="images/c2.jpg" alt="Breakfast Blend" width="160px">
+            <h3>Breakfast Blend</h3>
+            <h5>Description: A light-to-medium roast designed for a bright/ balanced start to the day.
+                <br>
+                Tasting Notes: Light sweetness and a smooth finish.
+                <br>
+                Brewing: Great for drip, pour-over, and AeroPress.</h5>
+            <p>₹500</p>
+            <div class="order-controls">
+                <input type="number" class="quantity" value="1" min="1" id="quantity-breakfast-blend">
+                <button onclick="addToCart('Breakfast Blend', 'Bright and refreshing.', 'images/c2.jpg', 500, 'quantity-breakfast-blend')">Add to Cart</button>
+            </div>
+        </div>
+
+        
+    </div>
+<!-- Footer Section -->
+<footer>
+    <div class="footer-container">
+        <!-- About Section -->
+        <div class="footer-section about">
+            <h3>About Bean Boutique</h3>
+            <p>At Bean Boutique, we are passionate about serving the finest quality coffee. From our carefully curated beans to our artisanal brewing methods, every cup is crafted with love and dedication. Visit us for a coffee experience like no other.</p>
+        </div>
+
+        <!-- Useful Links -->
+        <div class="footer-section links">
+            <h4>Useful Links</h4>
+            <ul>
+                <li><a href="#" class="hover-link">Home</a></li>
+                <li><a href="#" class="hover-link">About Us</a></li>
+                <li><a href="#" class="hover-link">Services</a></li>
+                <li><a href="#" class="hover-link">Privacy Policy</a></li>
+                <li><a href="#" class="hover-link">Terms & Conditions</a></li>
+            </ul>
+        </div>
+
+        <!-- Newsletter Subscription -->
+        <div class="footer-section newsletter">
+            <h4>Join Our Newsletter</h4>
+            <p>Stay updated with our latest offers, news, and coffee tips. Subscribe to our newsletter for exclusive content.</p>
+            <form>
+                <input type="email" placeholder="Enter your email">
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+
+        <!-- Social Media Links -->
+        <div class="footer-section social-media">
+            <h4>Follow Us</h4>
+            <a href="#" class="hover-link">
+                <img src="images/fb.png" alt="Facebook"> Facebook
+            </a>
+            <a href="https://www.instagram.com/_beanboutique/" class="hover-link">
+                <img src="images/insta.png" alt="Instagram"> Instagram
+            </a>
+            <a href="#" class="hover-link">
+                <img src="images/x.jpg" alt="Twitter"> Twitter
+            </a>
+        </div>
+    </div>
+
+    <!-- Google Map -->
+    <div class="map-container">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d1205.1227138114348!2d72.83336684139765!3d18.932205179173963!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sin!4v1728985368038!5m2!1sen!2sin" 
+            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+
+    <hr>
+    
+    <div class="footer-bottom">
+        <p>© 2024 Bean Boutique | All rights reserved.</p>
+    </div>
+</footer>
+    <script src="cart.js"></script>
+    
+</body>
+</html>

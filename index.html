@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bean Boutique</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Modal for first-time visitors -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <p>Welcome to our site!</p>
+    </div>
+</div> 
+
+<!-- Modal for Coupon Code -->
+<div id="couponModal" class="modal">
+    <div class="modal-content">
+        <span class="close-coupon">&times;</span>
+        <h2>Sign Up to get a coupon code!</h2>
+        <input type="email" id="emailInput" placeholder="Enter your email" required />
+        <button id="getCouponBtn">Sign Up</button>
+        <p id="couponCode" class="hidden">Your coupon code is: <strong id="generatedCode"></strong></p>
+        <p id="error" class="error hidden" >Please enter a valid email address.</p>
+    </div>
+</div>
+<!-- Header Section -->
+<header>
+    <nav>
+        <div class="logo">Bean Boutique</div>
+        <ul>
+            <li><a href="index.html" class="hover-link">Home</a></li>
+            <li><a href="coffeesel.html" class="hover-link">Coffee Selection</a></li>
+            <li><a href="brewingeq.html" class="hover-link">Brewing Equipment</a></li>
+            <li><a href="events.html" class="hover-link">Events</a></li>
+            <li><a href="offers.html" class="hover-link">Special Offers</a></li>
+            <li><a href="cart.html" class="hover-link">Cart</a></li>
+        </ul>
+        <div class="search-bar">
+            <input type="text" placeholder="Search..." class="search-input">
+            <button class="search-button">&#128270;</button>
+        </div>
+    </nav>
+</header>
+
+
+    <!-- Main Section -->
+    <main>
+        <section class="hero">
+
+        <!-- Hero Section -->
+       
+            <div class="slideshow-container">
+                <div class="slide fade">
+                    <img src="images/FrenchRoast.webp" alt="Coffee Beans">
+                    <div class="caption">Freshly roasted coffee beans</div>
+                </div>
+                <div class="slide fade">
+                    <img src="images/cofsto.jpg" alt="Brewing Equipment">
+                    <div class="caption">Top-notch brewing equipment</div>
+                </div>
+                <div class="slide fade">
+                    <img src="images/customers.webp" alt="Enjoying Coffee">
+                    <div class="caption">Enjoy your coffee</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="infographic-section">
+            <div class="infographic-item">
+                <img src="images/Icon1.png" alt="Green Bean Icon" class="infographic-icon">
+                <h3>The Green Bean</h3>
+                <p>We source the finest green coffee beans from ethically responsible farms, ensuring top quality and sustainability.</p>
+            </div>
+            
+            <div class="infographic-item">
+                <img src="images/Icon2-01.png" alt="Roasting Process Icon" class="infographic-icon">
+                <h3>Roasting Process</h3>
+                <p>Our expert roasters craft each batch to perfection, enhancing flavor profiles with precise roasting techniques.</p>
+            </div>
+            
+            <div class="infographic-item">
+                <img src="images/Icon3-01-1.png" alt="Grinding Icon" class="infographic-icon">
+                <h3>Grinding & Packaging</h3>
+                <p>Freshly roasted beans are ground to order and sealed to preserve the rich aroma and taste for our customers.</p>
+            </div>
+            
+            <div class="infographic-item">
+                <img src="images/Icon4-01-1.png" alt="Brewing Icon" class="infographic-icon">
+                <h3>Brewing Suggestions</h3>
+                <p>Explore various brewing methods for the ultimate coffee experience, whether you prefer espresso, pour-over, or French press.</p>
+            </div>
+        </section>
+    </main> 
+ <!-- YouTube Video -->
+<iframe width="550" height="310" 
+src="https://www.youtube.com/embed/PG6M0VBzSBI?autoplay=1&loop=1&playlist=PG6M0VBzSBI&mute=1" 
+title="YouTube video player" frameborder="0" 
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+</iframe>
+
+
+<!-- Footer Section -->
+<footer>
+    <div class="footer-container">
+        <!-- About Section -->
+        <div class="footer-section about">
+            <h3>About Bean Boutique</h3>
+            <p>At Bean Boutique, we are passionate about serving the finest quality coffee. From our carefully curated beans to our artisanal brewing methods, every cup is crafted with love and dedication. Visit us for a coffee experience like no other.</p>
+        </div>
+
+        <!-- Useful Links -->
+        <div class="footer-section links">
+            <h4>Useful Links</h4>
+            <ul>
+                <li><a href="#" class="hover-link">Home</a></li>
+                <li><a href="#" class="hover-link">About Us</a></li>
+                <li><a href="#" class="hover-link">Services</a></li>
+                <li><a href="#" class="hover-link">Privacy Policy</a></li>
+                <li><a href="#" class="hover-link">Terms & Conditions</a></li>
+            </ul>
+        </div>
+
+        <!-- Newsletter Subscription -->
+        <div class="footer-section newsletter">
+            <h4>Join Our Newsletter</h4>
+            <p>Stay updated with our latest offers, news, and coffee tips. Subscribe to our newsletter for exclusive content.</p>
+            <form>
+                <input type="email" placeholder="Enter your email">
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+
+        <!-- Social Media Links -->
+        <div class="footer-section social-media">
+            <h4>Follow Us</h4>
+            <a href="#" class="hover-link">
+                <img src="images/fb.png" alt="Facebook"> Facebook
+            </a>
+            <a href="#" class="hover-link">
+                <img src="images/insta.png" alt="Instagram"> Instagram
+            </a>
+            <a href="#" class="hover-link">
+                <img src="images/x.jpg" alt="Twitter"> Twitter
+            </a>
+        </div>
+    </div>
+
+    <!-- Google Map -->
+    <div class="map-container">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d1205.1227138114348!2d72.83336684139765!3d18.932205179173963!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sin!4v1728985368038!5m2!1sen!2sin" 
+            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+
+    <hr>
+    
+    <div class="footer-bottom">
+        <p>© 2024 Bean Boutique | All rights reserved.</p>
+    </div>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

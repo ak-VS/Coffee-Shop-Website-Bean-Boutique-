@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events - Bean Boutique</title>
+    <link rel="stylesheet" href="events.css"> <!-- Link to External CSS -->
+
+
+</head>
+<body>
+<!-- Header Section -->
+<header>
+    <nav>
+        <div class="logo">Bean Boutique</div>
+        <ul>
+            <li><a href="index.html" class="hover-link">Home</a></li>
+            <li><a href="coffeesel.html" class="hover-link">Coffee Selection</a></li>
+            <li><a href="brewingeq.html" class="hover-link">Brewing Equipment</a></li>
+            <li><a href="events.html" class="hover-link">Events</a></li>
+            <li><a href="offers.html" class="hover-link">Special Offers</a></li>
+            <li><a href="cart.html" class="hover-link">Cart</a></li>
+        </ul>
+        <div class="search-bar">
+            <input type="text" placeholder="Search..." class="search-input">
+            <button class="search-button">&#128270;</button>
+        </div>
+    </nav>
+</header>
+    
+
+    <!-- Events Section -->
+    <section class="events">
+        <div class="event-item">
+            <div class="event-image">
+                <img src="images/cofeve.webp" alt="Coffee Tasting Event">
+            </div>
+            <div class="event-info">
+                <h2>Coffee Tasting Extravaganza</h2>
+                <p><strong>Date:</strong> October 25, 2024</p>
+                <p><strong>Location:</strong> Bean Boutique, Mumbai</p>
+                <p>Join us for a delightful coffee-tasting event where we explore exotic beans from around the world. Learn the art of brewing, savor rare flavors, and meet fellow coffee enthusiasts.</p>
+                <button class="signup-btn">Register</button>
+            </div>
+        </div>
+
+        <div class="event-item">
+            <div class="event-image">
+                <img src="images/event1.png" alt="Barista Workshop">
+            </div>
+            <div class="event-info">
+                <h2>Barista Skills Workshop</h2>
+                <p><strong>Date:</strong> November 5, 2024</p>
+                <p><strong>Location:</strong> Bean Boutique, Mumbai</p>
+                <p>In this hands-on workshop, our expert baristas will teach you how to craft the perfect espresso, pour latte art, and use professional brewing equipment.</p>
+                <button class="signup-btn">Register</button>
+            </div>
+        </div>
+        
+
+        <div class="event-item">
+            <div class="event-image">
+                <img src="images/event3.jpg" alt="Coffee Culture Event">
+            </div>
+            <div class="event-info">
+                <h2>Exploring Coffee Culture: A Journey</h2>
+                <p><strong>Date:</strong> December 12, 2024</p>
+                <p><strong>Location:</strong> Bean Boutique, Mumbai</p>
+                <p>Join us for an in-depth discussion and tasting session focusing on the history, culture, and modern trends of coffee. Perfect for curious minds and coffee lovers.</p>
+                <button class="signup-btn">Register</button>
+            </div>
+        </div>
+    </section>
+
+<!-- Modal for Sign Up -->
+<div id="signupModal" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Registration</h2>
+        <form id="signupForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="text" id="phone" placeholder="Your Phone Number" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <label for="contactMethod">Preferred Contact Method:</label>
+            <select id="contactMethod" required>
+                <option value="">Select...</option>
+                <option value="email">Email</option>
+                <option value="phone">Phone</option>
+            </select>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+</div>
+
+<!-- Modal for Success Message -->
+<div id="successModal" class="modal">
+    <div class="modal-content">
+        <span class="close-success">&times;</span>
+        <h2>Registration Successful!</h2>
+        <p>Thank you for Registering to the Event! We will contact you and provide details shortly.</p>
+    </div>
+</div>
+
+
+ <!-- Footer Section -->
+<footer>
+    <div class="footer-container">
+        <!-- About Section -->
+        <div class="footer-section about">
+            <h3>About Bean Boutique</h3>
+            <p>At Bean Boutique, we are passionate about serving the finest quality coffee. From our carefully curated beans to our artisanal brewing methods, every cup is crafted with love and dedication. Visit us for a coffee experience like no other.</p>
+        </div>
+
+        <!-- Useful Links -->
+        <div class="footer-section links">
+            <h4>Useful Links</h4>
+            <ul>
+                <li><a href="#" class="hover-link">Home</a></li>
+                <li><a href="#" class="hover-link">About Us</a></li>
+                <li><a href="#" class="hover-link">Services</a></li>
+                <li><a href="#" class="hover-link">Privacy Policy</a></li>
+                <li><a href="#" class="hover-link">Terms & Conditions</a></li>
+            </ul>
+        </div>
+
+        <!-- Newsletter Subscription -->
+        <div class="footer-section newsletter">
+            <h4>Join Our Newsletter</h4>
+            <p>Stay updated with our latest offers, news, and coffee tips. Subscribe to our newsletter for exclusive content.</p>
+            <form>
+                <input type="email" placeholder="Enter your email">
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+
+        <!-- Social Media Links -->
+        <div class="footer-section social-media">
+            <h4>Follow Us</h4>
+            <a href="#" class="hover-link">
+                <img src="images/fb.png" alt="Facebook"> Facebook
+            </a>
+            <a href="#" class="hover-link">
+                <img src="images/insta.png" alt="Instagram"> Instagram
+            </a>
+            <a href="#" class="hover-link">
+                <img src="images/x.jpg" alt="Twitter"> Twitter
+            </a>
+        </div>
+    </div>
+
+    <!-- Google Map -->
+    <div class="map-container">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d1205.1227138114348!2d72.83336684139765!3d18.932205179173963!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sin!4v1728985368038!5m2!1sen!2sin" 
+            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+
+    <hr>
+    
+    <div class="footer-bottom">
+        <p>© 2024 Bean Boutique | All rights reserved.</p>
+    </div>
+</footer>
+    <script src="signup.js"></script>
+    
+</body>
+</html>

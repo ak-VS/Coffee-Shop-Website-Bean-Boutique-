@@ -1,0 +1,499 @@
+/* General Styles */
+body {
+    font-family: 'Georgia', serif; /* Elegant font */
+    margin: 0;
+    padding: 0;
+    background-color: #000000; /* Black background */
+    color: #d8c49d; /* Light brown font color */
+    transition: background-color 0.5s ease, color 0.5s ease; /* Smooth transition */
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: color 0.3s ease; /* Transition for links */
+}
+
+a:hover {
+    color: #c59d5f; /* Light brown on hover */
+}
+/* Header Section */
+header {
+    background-color: #000;
+    padding: 20px 0;
+    border: 2px solid #d4af37;
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.7), 0 0 30px rgba(212, 175, 55, 0.5);
+}
+
+nav {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #d4af37;
+    font-size: 32px;
+    font-weight: bold;
+    text-shadow: 0 0 10px rgba(212, 175, 55, 0.7);
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: flex-end;
+}
+
+ul li {
+    margin-left: 20px;
+}
+
+ul li a {
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 20px;
+    display: inline-block;
+    text-shadow: 0 0 5px rgba(212, 175, 55, 0.7);
+}
+
+/* Hover Effects */
+.hover-link:hover {
+    color: #d4af37;
+    transition: color 0.3s;
+}
+/* Search Bar Styles */
+.search-bar {
+    position: relative;
+}
+
+.search-input {
+    width: 0;
+    padding: 8px;
+    border: none;
+    border-radius: 4px;
+    background: #222;
+    color: #fff;
+    transition: width 0.3s ease-in-out;
+    opacity: 0;
+}
+
+.search-button {
+    background: none;
+    border: none;
+    color: #d4af37;
+    font-size: 18px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+.search-button:hover {
+    color: #ffbb33;
+}
+
+.search-bar:hover .search-input {
+    width: 150px;
+    opacity: 1;
+}
+/* Hover effect for header links */
+.hover-link {
+    position: relative;
+    text-decoration: none;
+}
+
+.hover-link::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #c59d5f; /* Light brown */
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.3s ease;
+}
+
+.hover-link:hover::after {
+    transform: scaleX(1);
+    transform-origin: left;
+}
+
+.hover-link:hover {
+    color: #c59d5f;
+}
+
+/* Hero Section */
+.slideshow-container {
+    position: relative;
+    max-width: 100%;
+    height: 100%;
+}
+
+.slide {
+    display: none;
+    height: 100%;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.fade {
+    animation-name: fade;
+    animation-duration: 1.5s;
+}
+
+@keyframes fade {
+    from {opacity: 0.4;} 
+    to {opacity: 1;}
+}
+
+/* Info Sections */
+.info {
+    background-color: #000000; /* Black background */
+    text-align: center;
+    padding: 50px 20px;
+    color: #d8c49d; /* Light brown font */
+    animation: slideIn 0.5s ease; /* Slide-in effect */
+}
+
+.info h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #c59d5f; /* Light brown */
+    transition: transform 0.3s ease; /* Smooth transition */
+}
+
+.info h2:hover {
+    transform: scale(1.05); /* Slight scaling effect on hover */
+}
+
+.info p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.catalogue, .equipment-item, .event-item, .offer-item {
+    margin-bottom: 20px;
+}
+
+.hero {
+    position: relative;
+    height: 500px; /* Increased height for slider */
+    overflow: hidden; /* Ensure content doesn't overflow */
+}
+
+.infographic-section {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    padding: 50px;
+    background-color: #f4f4f4; /* Keep this light for contrast */
+}
+
+.infographic-item {
+    text-align: center;
+    max-width: 300px;
+}
+
+.infographic-icon {
+    width: 100px;
+    height: auto;
+    margin-bottom: 20px;
+    transition: transform 0.3s; /* Add transition */
+}
+
+.infographic-item:hover .infographic-icon {
+    transform: scale(1.1); /* Scale effect on hover */
+}
+
+.infographic-item h3 {
+    color: #c59d5f;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.infographic-item p {
+    font-size: 16px;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* General Footer Styles */
+footer {
+    background-color: #000; /* Black background */
+    color: #d8c49d; /* Light brown font */
+    padding: 30px 20px;
+    font-size: 14px;
+    text-align: center;
+    position: relative;
+    width: 100%;
+    transition: background-color 0.5s ease;
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.7);
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    text-align: left;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 250px;
+    margin-bottom: 20px;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+footer h3, footer h4 {
+    color: #d4af37; /* Gold color */
+    font-size: 18px;
+    margin-bottom: 15px;
+    text-shadow: 0 0 10px rgba(212, 175, 55, 0.7);
+}
+
+footer p, footer a {
+    font-size: 14px;
+    color: #d8c49d; /* Light brown */
+}
+
+footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+footer ul li {
+    margin-bottom: 10px;
+}
+
+/* Hover Link Styles */
+.hover-link {
+    color: #fff;
+    text-decoration: none;
+    text-shadow: 0 0 5px rgba(212, 175, 55, 0.7);
+    transition: color 0.3s;
+}
+
+.hover-link:hover {
+    color: #ffbb33; /* Golden yellow on hover */
+}
+
+/* Social Media Links */
+footer .social-media a {
+    color: #d8c49d; /* Light brown */
+    margin: 0 10px;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    transition: color 0.3s, transform 0.3s;
+    text-shadow: 0 0 5px rgba(212, 175, 55, 0.7);
+}
+
+footer .social-media a:hover {
+    color: #ffbb33; /* Golden yellow */
+    transform: scale(1.2); /* Scale effect */
+}
+
+.social-media img {
+    width: 30px;
+    margin-right: 10px;
+}
+
+/* Newsletter Subscription */
+footer input[type="email"] {
+    padding: 8px;
+    width: 100%;
+    max-width: 250px;
+    border: none;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+footer button {
+    padding: 8px 15px;
+    background-color: #d4af37; /* Gold button */
+    color: #000;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+    font-size: 14px;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+footer button:hover {
+    background-color: #ffbb33; /* Brighter gold */
+    transform: scale(1.05); /* Slight scaling effect */
+}
+
+/* Google Map Styles */
+.map-container iframe {
+    width: 100%;
+    height: 300px;
+    border: 0;
+    border-radius: 0;
+    transition: transform 0.3s ease;
+}
+
+.map-container iframe:hover {
+    transform: scale(1.02);
+}
+
+/* Footer Bottom */
+.footer-bottom {
+    padding: 10px 0;
+    background-color: #000;
+}
+
+.footer-bottom p {
+    color: #c59d5f; /* Slightly lighter gold */
+    margin: 0;
+}
+
+hr {
+    border: 0.5px solid #c59d5f;
+    margin: 20px 0;
+}
+
+/* Modal Styles */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 10;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7); /* Darker overlay */
+    justify-content: center;
+    align-items: center;
+    transition: opacity 0.3s ease; /* Smooth transition for opacity */
+}
+
+.modal-content {
+    background-color: #000000; /* Black background */
+    padding: 30px; /* Increased padding */
+    text-align: center;
+    border-radius: 10px; /* Rounded corners */
+    width: 320px; /* Fixed width */
+    position: relative;
+    animation: fadeIn 0.5s; /* Fade-in effect */
+}
+
+/* Text Box (Input) Styles */
+.modal-content input[type="email"], 
+.modal-content input[type="text"] {
+    width: 90%; /* Full width of modal with padding */
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc; /* Light border */
+    border-radius: 8px; /* Rounded corners */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    font-size: 16px;
+    transition: border-color 0.3s, box-shadow 0.3s; /* Smooth transition */
+    outline: none; /* No outline on focus */
+}
+
+.modal-content input[type="email"]:focus, 
+.modal-content input[type="text"]:focus {
+    border-color: #d8c49d; /* Light brown border on focus */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* More pronounced shadow on focus */
+}
+
+/* Submit Button Styles */
+.modal-content button {
+    width: 90%;
+    background-color: #d8c49d; /* Light brown background */
+    color: #fff; /* White text */
+    padding: 12px;
+    margin-top: 15px;
+    border: none; /* Remove default border */
+    border-radius: 8px; /* Rounded corners */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.3s, box-shadow 0.3s; /* Smooth transitions */
+}
+
+.modal-content button:hover {
+    background-color: #924404; /* Golden hover color */
+    transform: translateY(-2px); /* Lift effect */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* Deeper shadow on hover */
+}
+.hidden {
+    display: none; /* Hide elements with this class */
+}
+
+.error {
+    color: red; /* Error message color */
+}
+/* Map container styling */
+.map-container {
+    margin-top: 20px;
+    width: 100%;
+    max-width: 600px; /* Limit the map's max width */
+    margin-left: auto;
+    margin-right: auto; /* Center the map */
+}
+
+iframe {
+    border: none;
+    width: 100%;
+    height: 300px;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideIn {
+    from { transform: translateY(-20px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+/* Responsive Styles */
+@media screen and (max-width: 768px) {
+    nav ul li {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .modal-content {
+        width: 90%;
+    }
+
+    .info {
+        padding: 20px;
+    }
+
+    .hero {
+        height: 300px; /* Adjust hero height for smaller screens */
+    }
+
+    .infographic-section {
+        flex-direction: column; /* Stack infographic items vertically */
+        padding: 20px; /* Reduced padding for smaller screens */
+    }
+
+    .infographic-item {
+        margin-bottom: 20px; /* Space between infographic items */
+    }
+}
